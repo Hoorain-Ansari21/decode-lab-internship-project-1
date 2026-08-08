@@ -6,7 +6,7 @@ This project was completed as Project 1 for the AI Internship at Decode Labs.
 
 ## What it does
 
-- Asks for the user's name and age when the program starts
+- Asks for the user's name and age when the program starts, using a single `info()` function
 - Answers a fixed set of questions (like "hello", "my name?", "bye")
 - Lets the user change their saved name or age mid-conversation by typing something with the word "change" in it
 - Cleans up user input (lowercase, extra spaces removed) so the matching works even if punctuation or spacing is off
@@ -38,7 +38,8 @@ This project was completed as Project 1 for the AI Internship at Decode Labs.
 - Python 3
 - Built-in `input()` for interaction
 - Dictionary-based response lookup (no AI model, purely rule-based matching)
+- A single `info()` function with switches (`first`, `name`, `age`) to control whether it's collecting info for the first time or updating one specific value
 
 ## Notes
 
-This is a rule-based system, not a machine learning model. It matches user input directly against a fixed dictionary of keys, so it only understands the exact phrases listed above (after cleaning).
+This is a rule-based system, not a machine learning model. It matches user input directly against a fixed dictionary of keys, so it only understands the exact phrases listed above (after cleaning). All name/age data is stored and updated directly inside the `Data` dictionary, so there's no risk of the saved info and the bot's answers going out of sync.
