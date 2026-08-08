@@ -33,6 +33,8 @@ def info(first=False, name=False, age=False):
         if name:
             name = input("Enter your name: ").strip().title()
             Data["my name?"] = f"Your name is {name}."
+            Data["hello"] = f"Hello! Nice to meet you {name}"
+
 
         if age:
             age = int(input("Enter your age: "))
@@ -93,7 +95,6 @@ while True:
         break
 
     process(inp=inp)   # send whatever the user typed to the process function
-
 
 
 print("\n---- See you Later! ----\n")
